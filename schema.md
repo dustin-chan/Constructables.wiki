@@ -1,4 +1,4 @@
-USERS
+## USERS
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -12,7 +12,7 @@ USERS
 | updated_at      | datetime  | not null                  |
 indexed on username, email and session token
 
-PROJECTS
+## PROJECTS
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -25,7 +25,7 @@ PROJECTS
 | updated_at     | datetime  | not null              |
 author_id references USERS, is indexed
 
-STEPS
+## STEPS
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -36,7 +36,7 @@ STEPS
 | updated_at     | datetime  | not null              |
 project_id references PROJECTS, is indexed
 
-COMMENTS
+## COMMENTS
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -47,7 +47,7 @@ COMMENTS
 | updated_at  | datetime  | not null                       |
 user_id references USERS, is indexed
 
-PROJECT_COMMENT
+## PROJECT_COMMENT
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -59,7 +59,7 @@ PROJECT_COMMENT
 project_id references PROJECTS, is indexed
 comment_id references COMMENTS, is indexed
 
-PARENT_COMMENT_CHILD_COMMENT
+## PARENT_COMMENT_CHILD_COMMENT
 
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
@@ -70,7 +70,7 @@ PARENT_COMMENT_CHILD_COMMENT
 | updated_at        | datetime  | not null              |
 parent_comment_id and child_comment_id reference COMMENTS, are indexed
 
-ASSETS
+## ASSETS
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -86,7 +86,7 @@ project_id references PROJECTS, is indexed
 user_id references USERS, is indexed
 comment_id references COMMENTS, is indexed
 
-FAVORITES
+## FAVORITES
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -98,7 +98,7 @@ FAVORITES
 user_id references USERS, is indexed
 project_id references PROJECTS, is indexed
 
-VIEWS
+## VIEWS
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -110,7 +110,7 @@ VIEWS
 user_id references USERS, is indexed
 project_id references PROJECTS, is indexed
 
-FOLLOWS
+## FOLLOWS
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -121,7 +121,7 @@ FOLLOWS
 | updated_at  | datetime  | not null              |
 follower_id and followee_id reference USERS, are indexed
 
-MESSAGES
+## MESSAGES
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
