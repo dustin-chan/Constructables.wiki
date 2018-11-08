@@ -11,10 +11,10 @@ deleting projects
 Users can add comments
 Users can update comments
 Users can delete comments
-5. Adding photos and videos to projects (04/11/2018, 1 day)
+5. Adding photos and videos to projects (11/20/2018, 1 day)
 Users can add assets to projects
 Users can update assets added to projects
 Users can delete assets added to projects
-6. Search projects by keyword (04/12/2018, 1 day)
+6. Search projects by keyword (11/21/2018, 1 day)
 react loads index
-7. Production README (04/13/2018, 0.5 days)
+7. Production README (11/22/2018, 0.5 days)
