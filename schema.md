@@ -20,6 +20,7 @@ PROJECTS
 | user_id        | integer   | not null, foreign key |
 | featured       | boolean   | not null              |
 | category       | string    | not null              |
+| description    | string    |                       |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 author_id references USERS, is indexed
