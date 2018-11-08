@@ -1,4 +1,5 @@
-```{
+```
+{
   entities: {
     projects: {
       1: {
@@ -48,4 +49,5 @@
     commentForm: ["Comment cannot be blank"],
   },
   session: { currentUserId: 25 }
-}```
+}
+```
