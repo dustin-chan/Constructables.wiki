@@ -1,6 +1,6 @@
 ## Components
 * Root
-* * App
+  * App
 * * * Navbar
 * * * Main Content Components
 * * * Footer
