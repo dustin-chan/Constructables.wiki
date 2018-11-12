@@ -1,6 +1,5 @@
 ## HTML
-* 
-*** GET
-
+* GET / StaticPagesController#root
+### sdf
 
 ## API Endpoints
