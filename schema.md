@@ -7,10 +7,12 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| image_url       | string    | indexed                   |
 | description     | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 indexed on username, email and session token
+image_url is indexed
 
 ## PROJECTS
 
@@ -20,10 +22,12 @@ indexed on username, email and session token
 | user_id        | integer   | not null, foreign key |
 | featured       | boolean   | not null              |
 | category       | string    | not null              |
-| description    | string    |                       |
+| image_url      | string    | not null, indexed     |
+| description    | string    | not null              |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 user_id references USERS, is indexed
+image_url is indexed
 
 ## STEPS
 
@@ -51,19 +55,14 @@ user_id references USERS, is indexed
 
 ## ASSETS
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| step_id     | integer   | foreign key           |
-| project_id  | integer   | foreign key           |
-| comment_id  | integer   | foreign key           |
-| user_id     | integer   | foreign key           |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-step_id references STEPS, is indexed
-project_id references PROJECTS, is indexed
-user_id references USERS, is indexed
-comment_id references COMMENTS, is indexed
+| column name   | data type | details               |
+|-------------  |-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| assetable_id  | integer   | foreign key, indexed  |
+| assetable_type| string    | foreign key, indexed  |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+assetable_id references COMMENTS and STEPS, is indexed
 
 ## FAVORITES
 
